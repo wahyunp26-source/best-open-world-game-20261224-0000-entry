@@ -27,9 +27,10 @@ assert.equal((html.match(/taken:false/g) || []).length, 8, 'exactly 8 shards');
 assert.equal((html.match(/\{id:'/g) || []).length, 8, 'exactly 8 landmarks');
 assert.equal((html.match(/line:'/g) || []).length, 5, 'exactly 5 villagers');
 
-// Entrypoint is stdlib-only Node.
+// Entrypoint is stdlib Node plus the vendored make.fun dossier library.
 assert.ok(main.includes("from 'node:http'"), 'main.ts serves with node:http');
-assert.ok(!/from '(?!node:)/.test(main), 'main.ts imports stdlib only');
+assert.ok(main.includes("from './vendor/makefun-game.ts'"), 'main.ts hands in via vendor');
+assert.ok(!/from '(?!node:|\.\/vendor\/)/.test(main), 'main.ts imports stdlib + vendor only');
 
 // Screenshots are real, non-trivial PNG renders.
 for (const name of [

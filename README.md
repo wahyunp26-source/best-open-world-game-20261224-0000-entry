@@ -42,7 +42,7 @@ shard island, a lantern harbor and an ember desert forge — gather the
 Offline, no network requests, keyboard and mouse in a desktop browser.
 
 ```sh
-node main.ts            # serves game/ — open the printed address
+node main.ts --serve    # serves game/ — open the printed address
 node main.ts --check    # verifies the hand-in files, exits 0
 ```
 

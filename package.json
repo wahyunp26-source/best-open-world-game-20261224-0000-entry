@@ -1,0 +1,1 @@
+{"description":"SUNFALL VALLEY — a complete open world game for the browser, no dependencies","engines":{"node":">=22.18"},"license":"MIT","name":"sunfall-valley","private":true,"scripts":{"check":"node main.ts --check","start":"node main.ts","test":"node test.mjs"},"type":"module","version":"1.0.0"}
